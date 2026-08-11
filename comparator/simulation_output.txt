@@ -1,0 +1,11 @@
+Time=0  | A=00 | B=00 | A>B=0 | A=B=1 | A<B=0
+
+Time=10 | A=01 | B=10 | A>B=0 | A=B=0 | A<B=1
+
+Time=20 | A=11 | B=01 | A>B=1 | A=B=0 | A<B=0
+
+Time=30 | A=10 | B=10 | A>B=0 | A=B=1 | A<B=0
+
+Time=40 | A=00 | B=11 | A>B=0 | A=B=0 | A<B=1
+
+Time=50 | A=10 | B=01 | A>B=1 | A=B=0 | A<B=0
